@@ -11,7 +11,7 @@ Welcome to the DailyLearning wiki!
 ---
 
 ## 📅 Weekly Logs
-- [Week 1 – Creational Patterns]
+- [Week 1 – Creational Patterns](week1-Creational-Pattern)
 - [Week 2 – Structural Patterns]
 - [Week 3 – Behavioral Patterns]
 - [Week 4 – SQL Advanced]
